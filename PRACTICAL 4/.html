@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Campus Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1 { letter-spacing: 1px; }
+        .notice { border-left: 4px solid #e09f3e; padding: 10px;
+                  background: #fff4df; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <h1>Campus Connect</h1>
+        <p>Discover, learn and grow</p>
+    </header>
+ 
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#about">About</a>
+    </nav>
+ 
+    <main>
+        <p class="notice" style="color:#704214;">
+            Notice: The new student activity schedule is now available.
+        </p>
+ 
+        <section id="activities">
+            <h2>Campus Activities</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Technology Club</h3>
+                    <p>Explore coding, robotics and new technologies.</p>
+                </article>
+                <article class="card">
+                    <h3>Literary Club</h3>
+                    <p>Take part in writing, reading and speaking events.</p>
+                </article>
+                <article class="card">
+                    <h3>Sports Club</h3>
+                    <p>Build teamwork and participate in sports.</p>
+                </article>
+            </div>
+        </section>
+ 
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Campus Connect shares useful information about student life.</p>
+        </section>
+    </main>
+ 
+    <footer>Campus Connect | 2026</footer>
+</body>
+</html>
+STYLE.CSS
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6;
+       background: #f4f7fb; color: #243447; }
+.site-header { background: #17365d; color: white; text-align: center; padding: 25px; }
+.navbar { display: flex; justify-content: center; gap: 25px;
+          background: #24527a; padding: 12px; }
+.navbar a { color: white; text-decoration: none; }
+main { max-width: 1000px; margin: auto; padding: 20px; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; }
+.card { flex: 1 1 220px; background: white; padding: 18px;
+        border-radius: 8px; box-shadow: 0 2px 7px #00000014; }
+footer { text-align: center; background: #17365d; color: white; padding: 14px; }
+ 
+@media (max-width: 600px) {
+    .navbar { flex-direction: column; align-items: center; gap: 8px; }
+    .site-header { padding: 16px; }
+    main { padding: 12px; }
+}
