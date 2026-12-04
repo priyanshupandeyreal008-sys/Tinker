@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #eef3f8; padding: 20px; }
+        main { max-width: 600px; margin: auto; background: white;
+               padding: 25px; border-radius: 10px; }
+        label { display: block; margin-top: 13px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 9px; margin-top: 5px;
+                                  box-sizing: border-box; }
+        button { margin-top: 18px; padding: 10px 18px; background: #17365d;
+                 color: white; border: 0; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Student Registration Form</h1>
+            <p>Please enter your details below.</p>
+        </header>
+ 
+        <form action="#" method="get">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your name" required>
+ 
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="name@example.com" required>
+ 
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" name="phone"
+                   pattern="[0-9]{10}" placeholder="10-digit number" required>
+ 
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+ 
+            <label for="branch">Branch</label>
+            <select id="branch" name="branch" required>
+                <option value="">Select branch</option>
+                <option value="CSE">Computer Science and Engineering</option>
+                <option value="IT">Information Technology</option>
+                <option value="ECE">Electronics and Communication</option>
+            </select>
+ 
+            <p>Gender</p>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+ 
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="4"
+                      placeholder="Enter your address"></textarea>
+ 
+            <label>
+                <input type="checkbox" name="terms" required>
+                I confirm that the information is correct.
+            </label>
+ 
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+        </form>
+    </main>
+</body>
+</html>
